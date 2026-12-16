@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in — Little Shop</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body data-page="login">
+  <header id="header"></header>
+  <main class="container page auth-wrap">
+    <section class="panel auth-panel">
+      <p class="eyebrow">Welcome back</p><h1>Sign in</h1>
+      <div id="message" class="message" role="status" hidden></div>
+      <form id="auth-form" class="form">
+        <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" maxlength="128" required></label>
+        <button class="button button-dark" type="submit">Sign in</button>
+      </form>
+      <p class="form-note">New to the shop? <a href="/register.html">Create an account</a>.</p>
+    </section>
+  </main>
+  <footer id="footer"></footer>
+</body>
+</html>

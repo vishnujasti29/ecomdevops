@@ -1,0 +1,92 @@
+[
+  {
+    "id": "p1",
+    "name": "Everyday Ceramic Mug",
+    "category": "Home",
+    "description": "A hand-finished ceramic mug for slow mornings, afternoon tea, and all the little pauses in between.",
+    "price": 24,
+    "stock": 30,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "p2",
+    "name": "Linen Table Runner",
+    "category": "Home",
+    "description": "Soft, naturally textured linen brings an easy, welcoming finish to your everyday table.",
+    "price": 48,
+    "stock": 18,
+    "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "p3",
+    "name": "Minimal Desk Lamp",
+    "category": "Home",
+    "description": "An adjustable metal desk lamp with a warm glow, made for focused work and cozy evenings.",
+    "price": 89,
+    "stock": 12,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "p4",
+    "name": "Canvas Market Tote",
+    "category": "Accessories",
+    "description": "A sturdy everyday cotton tote with reinforced handles and plenty of room for market finds.",
+    "price": 36,
+    "stock": 27,
+    "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "p5",
+    "name": "Classic Leather Wallet",
+    "category": "Accessories",
+    "description": "A slim full-grain leather wallet with carefully considered space for cards and cash.",
+    "price": 64,
+    "stock": 15,
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "p6",
+    "name": "Stoneware Serving Bowl",
+    "category": "Home",
+    "description": "A generously sized stoneware bowl for sharing salads, serving fruit, or keeping on display.",
+    "price": 58,
+    "stock": 20,
+    "image": "https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "p7",
+    "name": "Botanical Room Mist",
+    "category": "Wellness",
+    "description": "A fresh botanical room mist to bring a calm, uplifting scent to your favorite space.",
+    "price": 22,
+    "stock": 40,
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "p8",
+    "name": "Woven Cotton Throw",
+    "category": "Home",
+    "description": "A soft, breathable cotton throw with a subtle woven pattern and a comfortable, relaxed feel.",
+    "price": 92,
+    "stock": 9,
+    "image": "https://images.unsplash.com/photo-1600369671236-e74521d4b6ad?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "p9",
+    "name": "Everyday Water Bottle",
+    "category": "Accessories",
+    "description": "A reusable stainless-steel bottle that travels easily from your morning commute to weekend walks.",
+    "price": 32,
+    "stock": 35,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "p10",
+    "name": "Hand Care Duo",
+    "category": "Wellness",
+    "description": "A gentle hand wash and nourishing lotion duo with a clean, refreshing botanical scent.",
+    "price": 42,
+    "stock": 22,
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+  }
+]

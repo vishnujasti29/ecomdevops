@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Little Shop — Thoughtful everyday finds</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body data-page="home">
+  <header id="header"></header>
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">Good things for everyday</p>
+      <h1>Find a little<br>something lovely.</h1>
+      <p>Thoughtful everyday essentials, chosen with care.</p>
+      <a class="button button-dark" href="#shop">Browse the shop <span aria-hidden="true">→</span></a>
+    </section>
+    <section id="shop" class="section">
+      <div class="section-title"><div><p class="eyebrow">Our collection</p><h2>Shop the good stuff</h2></div></div>
+      <div class="filters">
+        <label><span class="sr-only">Search products</span><input id="search" type="search" placeholder="Search products..."></label>
+        <label><span class="sr-only">Filter by category</span><select id="category"><option value="">All categories</option></select></label>
+      </div>
+      <p id="result-count" class="muted"></p>
+      <div id="product-grid" class="product-grid" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer id="footer"></footer>
+</body>
+</html>

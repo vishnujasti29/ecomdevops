@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account — Little Shop</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body data-page="register">
+  <header id="header"></header>
+  <main class="container page auth-wrap">
+    <section class="panel auth-panel">
+      <p class="eyebrow">Make yourself at home</p><h1>Create an account</h1>
+      <div id="message" class="message" role="status" hidden></div>
+      <form id="auth-form" class="form">
+        <label>Your name<input name="name" type="text" autocomplete="name" minlength="2" maxlength="80" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+        <label>Password<input name="password" type="password" autocomplete="new-password" minlength="8" maxlength="128" required></label>
+        <label>Confirm password<input name="confirmPassword" type="password" autocomplete="new-password" minlength="8" maxlength="128" required></label>
+        <button class="button button-dark" type="submit">Create account</button>
+      </form>
+      <p class="form-note">Already have an account? <a href="/login.html">Sign in</a>.</p>
+    </section>
+  </main>
+  <footer id="footer"></footer>
+</body>
+</html>
